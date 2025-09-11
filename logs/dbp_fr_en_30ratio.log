@@ -1,0 +1,33 @@
+39654 2112
+node_size:	 39654
+rel_size:	 4224
+triple_size:	 353543
+loading raw data...
+
+[epoch 49] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.5662 0.837  0.958 ], mr = 10.196, mrr = 0.655, time = 7.5730 s 
+r2l: acc of top [1, 10, 50] = [0.5581 0.8343 0.957 ], mr = 10.260, mrr = 0.650, time = 7.5732 s
+
+[epoch 99] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.7269 0.9547 0.992 ], mr = 3.236, mrr = 0.809, time = 8.8272 s 
+r2l: acc of top [1, 10, 50] = [0.7319 0.9521 0.992 ], mr = 3.323, mrr = 0.811, time = 8.8275 s
+
+[epoch 149] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.8043 0.9751 0.9967], mr = 2.201, mrr = 0.869, time = 7.3590 s 
+r2l: acc of top [1, 10, 50] = [0.8009 0.9772 0.9961], mr = 2.272, mrr = 0.867, time = 7.3592 s
+
+[epoch 199] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.852  0.9847 0.9979], mr = 1.793, mrr = 0.904, time = 7.5033 s 
+r2l: acc of top [1, 10, 50] = [0.8497 0.9861 0.9975], mr = 1.812, mrr = 0.903, time = 7.5035 s
+
+[epoch 249] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.865  0.9872 0.9987], mr = 1.695, mrr = 0.913, time = 7.2002 s 
+r2l: acc of top [1, 10, 50] = [0.8634 0.9888 0.9977], mr = 1.707, mrr = 0.913, time = 7.2004 s
+
+[epoch 299] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.8681 0.9878 0.9988], mr = 1.664, mrr = 0.916, time = 7.3362 s 
+r2l: acc of top [1, 10, 50] = [0.8668 0.9893 0.9979], mr = 1.672, mrr = 0.915, time = 7.3364 s
+
+[epoch 349] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.8771 0.9899 0.9984], mr = 1.735, mrr = 0.922, time = 7.3112 s 
+r2l: acc of top [1, 10, 50] = [0.8767 0.99   0.9974], mr = 2.359, mrr = 0.923, time = 7.3114 s

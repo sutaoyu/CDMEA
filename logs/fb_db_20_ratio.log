@@ -1,0 +1,21 @@
+27793 1625
+node_size:	 27793
+rel_size:	 3250
+triple_size:	 666281
+loading raw data...
+
+[epoch 49] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.347  0.6481 0.819 ], mr = 69.653, mrr = 0.449, time = 40.1182 s 
+r2l: acc of top [1, 10, 50] = [0.3477 0.6401 0.8157], mr = 75.152, mrr = 0.448, time = 40.1184 s
+
+[epoch 99] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.5016 0.7776 0.8934], mr = 44.210, mrr = 0.596, time = 42.8417 s 
+r2l: acc of top [1, 10, 50] = [0.5096 0.777  0.89  ], mr = 48.334, mrr = 0.602, time = 42.8419 s
+
+[epoch 149] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.6294 0.8531 0.9251], mr = 36.115, mrr = 0.709, time = 41.7520 s 
+r2l: acc of top [1, 10, 50] = [0.6371 0.8518 0.9192], mr = 39.705, mrr = 0.714, time = 41.7522 s
+
+[epoch 199] checkpoint!
+l2r: acc of top [1, 10, 50] = [0.6737 0.8612 0.9224], mr = 51.336, mrr = 0.741, time = 40.2027 s 
+r2l: acc of top [1, 10, 50] = [0.6761 0.8592 0.9213], mr = 63.198, mrr = 0.744, time = 40.2029 s
