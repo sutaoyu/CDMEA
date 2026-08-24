@@ -71,7 +71,6 @@ dbp_fr_en_30ratio.log
 | Graph layer                   | 2            | 1, 2, 3, 4, 5                  |
 | Graph feature size            | 300          | 100, 200, 300, 400, 500        |
 | Visual feature size           | 100          | 50, 100, 200, 300, 400, 500    |
-| $\beta$ in Eq.(23)            | 0.2          | 0.0, 0.1, 0.2, 0.3, 0.4 ~ 0.9  |
 
 
 
@@ -121,4 +120,4 @@ We appreciate [MCLEA](https://github.com/lzxlin/MCLEA), [MEAformer](https://gith
 
 - CCF-A class paper hack✨: When using open-source code, take a moment to star the repo ⭐ and cite the paper 📌. You boost your score, we get hyped. Total win!
 
-- 发CCF-A类论文的**隐藏攻略**：你点过的Star⭐是作者代码被看见的星光，你写的引用📌是作者科研价值的盖章认证。毕竟谁会拒绝一个主动给代码打call的学术新星呢？
+- 发CCF-A类论文的**隐藏攻略**：你点过的Star⭐是作者代码被看见的星光，你写的引用📌是作者科研价值的盖章认证。路过点Star，下次发A啊!!!
