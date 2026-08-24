@@ -32,6 +32,11 @@ The multi-modal version of DBP15K dataset comes from the [EVA](https://github.co
 bash run.sh
 ```
 
+### Bilingual-KG
+```
+bash run_dbp.sh
+```
+
 ## logs
 
 - The training log will save in the `logs` directory

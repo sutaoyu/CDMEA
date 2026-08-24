@@ -15,7 +15,7 @@ fi
 
 echo "Running with dataset=${dataset}, ratio=${ratio}"
 head_name=${dataset}
-file_name=${head_name}_bsize${bsize}_${ratio}
+file_name=${head_name}_${ratio}
 echo ${file_name}
 
 CUDA_VISIBLE_DEVICES=${gpu_id} python3 -u src/run.py \
